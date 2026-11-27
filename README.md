@@ -48,7 +48,7 @@
 
 ###
 
-<h2 align="left">Contatti</h2>
+<h2 align="left">Contact</h2>
 
 ###
 
