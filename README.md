@@ -1,16 +1,16 @@
-<h1 align="left">Benvenuto! 👋</h1>
+<h1 align="left">Hi! 👋</h1>
 
 ###
 
-<p align="left">Mi chiamo Francesco, sono uno sviluppatore web e software con esperienza sia lato front-end che back-end.</p>
+<p align="left">My name is Francesco, and I’m a web and software developer with experience in both front-end and back-end development.</p>
 
 ###
 
-<h2 align="left">Informazioni</h2>
+<h2 align="left">Information</h2>
 
 ###
 
-<p align="left">📚 Appassionato di tutto ciò che riguarda il mondo informatico, sono in costante studio per accrescere le mie competenze.<br><br>✨ Passione per la lettura e scrittura di testi brevi e romanzi.</p>
+<p align="left">📚 Passionate about everything related to the IT world, I am constantly learning to expand and improve my skills.<br><br>✨ Passionate about reading and writing short stories and novels.</p>
 
 ###
 
@@ -29,11 +29,9 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vue.js logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo" />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react.js logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo" />
   <img width="12" />
